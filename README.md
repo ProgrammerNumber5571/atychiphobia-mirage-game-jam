@@ -6,7 +6,7 @@ A survival horror game made in a team for **Pixel Forge Jam #2 (Haunted Edition)
 
 ![Screenshot](https://img.itch.zone/aW1hZ2UvNDc0NjY3OS8yODMyMDQ4MS5wbmc=/original/O4KiHJ.png)
 
-![Screenshot](https://img.itch.zone/aW1hZ2UvNDc0NjY3OS8yODMyMDQ4My5wbmc=/original/rX6AEf.png)
+![Screenshot](https://img.itch.zone/aW1hZ2UvNDc0NjY3OS8yODMyMDQ4MC5wbmc=/original/f8Xrfz.png)
 
 ## How it was made
 
